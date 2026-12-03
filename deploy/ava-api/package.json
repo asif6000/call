@@ -1,0 +1,15 @@
+{
+  "name": "ava-api-deploy",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Standalone deployment bundle for the AVA API (Express + shared package).",
+  "workspaces": ["packages/*", "apps/api"],
+  "scripts": {
+    "build": "npm run build -w @voicebridge/shared && npm run build -w @voicebridge/api",
+    "start": "node apps/api/dist/index.js",
+    "migrate": "echo 'Apply supabase-migrations/*.sql in the Supabase SQL editor, in filename order'"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

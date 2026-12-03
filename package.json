@@ -1,0 +1,29 @@
+{
+  "name": "voicebridge",
+  "version": "1.0.0",
+  "private": true,
+  "description": "SMS-to-AI voice automatic calling platform (Bangla/English) with consent-gated outbound calling.",
+  "workspaces": [
+    "apps/api",
+    "apps/web",
+    "packages/*"
+  ],
+  "scripts": {
+    "build:shared": "npm run build -w @voicebridge/shared",
+    "dev": "npm run build:shared && concurrently -k -n api,worker,web -c blue,magenta,green \"npm run dev -w @voicebridge/api\" \"npm run dev:worker -w @voicebridge/api\" \"npm run dev -w @voicebridge/web\"",
+    "dev:api": "npm run dev -w @voicebridge/api",
+    "dev:worker": "npm run dev:worker -w @voicebridge/api",
+    "dev:web": "npm run dev -w @voicebridge/web",
+    "build": "npm run build:shared && npm run build -w @voicebridge/api && npm run build -w @voicebridge/web",
+    "typecheck": "npm run build:shared && npm run typecheck --workspaces --if-present",
+    "test": "npm run build:shared && npm run test -w @voicebridge/api",
+    "seed": "npm run seed -w @voicebridge/api",
+    "e2e:dev": "npm run e2e:dev -w @voicebridge/api"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

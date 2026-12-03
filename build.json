@@ -1,0 +1,49 @@
+﻿{
+  "id": "b03db0c8-dd05-420a-bbab-ba39075f10c4",
+  "status": "FINISHED",
+  "platform": "ANDROID",
+  "artifacts": {
+    "buildUrl": "https://expo.dev/artifacts/eas/nnb_IYUfZLQfimTdGtSbA9JIcSCbr5eFauXo_4CsTeE.apk",
+    "applicationArchiveUrl": "https://expo.dev/artifacts/eas/nnb_IYUfZLQfimTdGtSbA9JIcSCbr5eFauXo_4CsTeE.apk"
+  },
+  "fingerprint": {
+    "id": "01a23a5a-603f-7807-8654-9fb114f0ae57",
+    "hash": "4ccf91c6306704818ed9789036c8c6475233496b"
+  },
+  "initiatingActor": {
+    "id": "b3807394-e0e3-49c6-a86a-9abf4f36e4af",
+    "displayName": "bonnamst28"
+  },
+  "logFiles": [
+    "https://storage.googleapis.com/eas-workflows-production/logs/d0fb08d7-122e-4154-97b5-ab0a512e89b7/b03db0c8-dd05-420a-bbab-ba39075f10c4/2026-12-03T05%3A23%3A31Z-dba39967-a159-43f6-8a20-057bd302b2bc.txt?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=www-production%40exponentjs.iam.gserviceaccount.com%2F20261203%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20261203T062957Z&X-Goog-Expires=900&X-Goog-SignedHeaders=host&X-Goog-Signature=8f0ad25542c014d85588e83b374741d5cabed9b2feb8590d9edfa07391761b1491874c2109aacda92e817d806f0f5e3d50eb01646a5c8e730e77ab36821761262a4b27a89d77ab5d80f75b41e207084242d374841f701789129bcfa1fc90edb5bac307db2cb6c04ef29a7d5aa353718153bd1b379aca3cff98a42a5ff04c0ef0a29d27a4dc2fed44bbc30d4fb394f4b45ebfdc6eb642c095d5a560c84b125bcd3d2b3faf1ed659d39f891063f143b3762e63a80f44a6de2948b1d55341f7087be85109a5811b8ebab8765650407f723e0ab0ce40d6e446dab9b30c751626632472958d070ea2e3a7a0ae09a2122869dd7137f9e734ad70a14df4535abe0edc2a"
+  ],
+  "app": {
+    "id": "d0fb08d7-122e-4154-97b5-ab0a512e89b7",
+    "name": "ava-calling",
+    "slug": "ava-calling",
+    "ownerAccount": {
+      "id": "d1a57f86-0552-4779-be10-fc50641fab5d",
+      "name": "bonnamst28s-team"
+    }
+  },
+  "distribution": "INTERNAL",
+  "buildProfile": "preview",
+  "appIdentifier": "com.ava.calling",
+  "sdkVersion": "58.0.0",
+  "appVersion": "1.0.0",
+  "appBuildVersion": "1",
+  "gitCommitHash": "c2c6fd12f1cae5b9adeb7b3f63dd6881e4b5f634",
+  "gitCommitMessage": "AVA Expo mobile app",
+  "priority": "NORMAL",
+  "createdAt": "2026-12-03T05:23:28.691Z",
+  "updatedAt": "2026-12-03T05:31:06.941Z",
+  "completedAt": "2026-12-03T05:31:06.745Z",
+  "expirationDate": "2026-12-17T05:23:28.719Z",
+  "isForIosSimulator": false,
+  "metrics": {
+    "buildWaitTime": 697,
+    "buildQueueTime": 6329,
+    "buildDuration": 451028
+  }
+}
+

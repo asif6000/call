@@ -1,0 +1,36 @@
+import { Router } from "express";
+import { healthRouter } from "./health";
+import { meRouter } from "./me";
+import { dashboardRouter } from "./dashboard";
+import { analyticsRouter } from "./analytics";
+import { voicesRouter } from "./voices";
+import { callsRouter } from "./calls";
+import { smsRouter } from "./sms";
+import { contactsRouter } from "./contacts";
+import { walletRouter } from "./wallet";
+import { sendersRouter } from "./senders";
+import { blockedRouter } from "./blocked";
+import { settingsRouter } from "./settings";
+import { webhooksRouter } from "./webhooks";
+import { recordingsRouter } from "./recordings";
+import { internalRouter } from "./internal";
+import { agentsCampaignsRouter } from "./agents-campaigns";
+
+export const apiRouter = Router();
+
+apiRouter.use(healthRouter);
+apiRouter.use(meRouter);
+apiRouter.use(dashboardRouter);
+apiRouter.use(analyticsRouter);
+apiRouter.use(voicesRouter);
+apiRouter.use(callsRouter);
+apiRouter.use(smsRouter);
+apiRouter.use(contactsRouter);
+apiRouter.use(walletRouter);
+apiRouter.use(sendersRouter);
+apiRouter.use(blockedRouter);
+apiRouter.use(settingsRouter);
+apiRouter.use(webhooksRouter);
+apiRouter.use(recordingsRouter);
+apiRouter.use(internalRouter);
+apiRouter.use(agentsCampaignsRouter);
