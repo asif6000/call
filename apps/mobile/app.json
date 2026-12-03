@@ -1,0 +1,42 @@
+{
+  "expo": {
+    "name": "AVA Calling",
+    "slug": "ava-calling",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "backgroundColor": "#ffffff",
+    "platforms": [
+      "ios",
+      "android"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.ava.calling"
+    },
+    "android": {
+      "package": "com.ava.calling",
+      "softwareKeyboardLayoutMode": "pan",
+      "permissions": [
+        "android.permission.INTERNET"
+      ]
+    },
+    "plugins": [
+      "expo-status-bar",
+      [
+        "expo-build-properties",
+        {
+          "android": {
+            "usesCleartextTraffic": true
+          }
+        }
+      ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "d0fb08d7-122e-4154-97b5-ab0a512e89b7"
+      }
+    },
+    "owner": "bonnamst28s-team"
+  }
+}
